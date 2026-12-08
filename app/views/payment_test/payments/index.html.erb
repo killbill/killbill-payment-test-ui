@@ -37,28 +37,28 @@
                               </button>
                               <ul class="dropdown-menu header-menu shadow border-0 rounded-3" id="statusDropdown_menu" style="min-width: 12rem; display: none; position: absolute; z-index: 1000;">
                                 <li>
-                                  <%= button_to reset_path, method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: 0.875rem; cursor: pointer;', form_class: 'mb-0 w-100' do %>
-                                    <span style="font-weight: 500; font-size: 0.875rem; color: #344054;">Clear all status</span>
+                                  <%= button_to reset_path, method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: var(--font-size-14); cursor: pointer;', form_class: 'mb-0 w-100' do %>
+                                    <span style="font-weight: var(--font-weight-medium); font-size: var(--font-size-14); color: var(--color-neutral-600);">Clear all status</span>
                                   <% end %>
                                 </li>
                                 <li>
-                                  <%= button_to set_failed_state_path(state: :ERROR), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: 0.875rem; cursor: pointer;', form_class: 'mb-0 w-100' do %>
-                                    <span style="font-weight: 500; font-size: 0.875rem; color: #344054;">Configure ERROR</span>
+                                  <%= button_to set_failed_state_path(state: :ERROR), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: var(--font-size-14); cursor: pointer;', form_class: 'mb-0 w-100' do %>
+                                    <span style="font-weight: var(--font-weight-medium); font-size: var(--font-size-14); color: var(--color-neutral-600);">Configure ERROR</span>
                                   <% end %>
                                 </li>
                                 <li>
-                                  <%= button_to set_failed_state_path(state: :PENDING), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: 0.875rem; cursor: pointer;', form_class: 'mb-0 w-100' do %>
-                                    <span style="font-weight: 500; font-size: 0.875rem; color: #344054;">Configure PENDING</span>
+                                  <%= button_to set_failed_state_path(state: :PENDING), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: var(--font-size-14); cursor: pointer;', form_class: 'mb-0 w-100' do %>
+                                    <span style="font-weight: var(--font-weight-medium); font-size: var(--font-size-14); color: var(--color-neutral-600);">Configure PENDING</span>
                                   <% end %>
                                 </li>
                                 <li>
-                                  <%= button_to set_failed_state_path(state: :CANCELED), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: 0.875rem; cursor: pointer;', form_class: 'mb-0 w-100' do %>
-                                    <span style="font-weight: 500; font-size: 0.875rem; color: #344054;">Configure CANCELED</span>
+                                  <%= button_to set_failed_state_path(state: :CANCELED), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: var(--font-size-14); cursor: pointer;', form_class: 'mb-0 w-100' do %>
+                                    <span style="font-weight: var(--font-weight-medium); font-size: var(--font-size-14); color: var(--color-neutral-600);">Configure CANCELED</span>
                                   <% end %>
                                 </li>
                                 <li>
-                                  <%= button_to set_failed_state_path(state: :THROW), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: 0.875rem; cursor: pointer;', form_class: 'mb-0 w-100' do %>
-                                    <span style="font-weight: 500; font-size: 0.875rem; color: #344054;">Configure THROW</span>
+                                  <%= button_to set_failed_state_path(state: :THROW), method: :post, class: 'dropdown-item d-flex align-items-center gap-2 py-2 px-3', style: 'background: none; border: none; width: 100%; text-align: left; font-size: var(--font-size-14); cursor: pointer;', form_class: 'mb-0 w-100' do %>
+                                    <span style="font-weight: var(--font-weight-medium); font-size: var(--font-size-14); color: var(--color-neutral-600);">Configure THROW</span>
                                   <% end %>
                                 </li>
                               </ul>
